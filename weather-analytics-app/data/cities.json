@@ -1,0 +1,14 @@
+{
+  "cities": [
+    {"CityCode": "1277333", "CityName": "Bangalore"},
+    {"CityCode": "1264527", "CityName": "Chennai"},
+    {"CityCode": "1275004", "CityName": "Kolkata"},
+    {"CityCode": "1273294", "CityName": "Delhi"},
+    {"CityCode": "1275339", "CityName": "Mumbai"},
+    {"CityCode": "1259229", "CityName": "Pune"},
+    {"CityCode": "1255364", "CityName": "Jaipur"},
+    {"CityCode": "1269843", "CityName": "Hyderabad"},
+    {"CityCode": "1273874", "CityName": "Lucknow"},
+    {"CityCode": "1271951", "CityName": "Indore"}
+  ]
+}
